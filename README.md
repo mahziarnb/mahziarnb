@@ -2,11 +2,8 @@
 
 Frontend Developer (React) and Computer Engineering student with 7 months of internship experience, focused on building real-world products.
 
-While deepening my frontend engineering skills, I actively explore backend development and AI-assisted workflows (Vibe Coding) to understand the full lifecycle of how software goes from an idea to a working product. I’m not just interested in writing code—I care about the product decisions and architecture behind it.
+While deepening my frontend engineering skills, I actively explore backend development and AI-assisted workflows to understand the full lifecycle of how software goes from an idea to a working product. I’m not just interested in writing code—I care about the product decisions and architecture behind it.
 
-- 🔭 **Currently building:**
-  - Reverse-engineering **Google Keep** (a note-taking MVP) using AI-assisted workflows to master state management, offline caching, and product architecture.
-  - Hand-coding a **Digikala** clone (large-scale e-commerce platform) from scratch with **React** and **Tailwind CSS** to solidify core frontend fundamentals and complex UI patterns.
 - 🎯 **Focus areas:** Scalable Frontend Architecture, Product Lifecycle & AI-Assisted Engineering.
 
 ---
